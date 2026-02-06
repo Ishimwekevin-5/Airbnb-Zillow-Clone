@@ -1,0 +1,7 @@
+{
+  "name": "Zemini - AI-Powered Real Estate Hub",
+  "description": "A high-performance real estate search platform inspired by Zillow, featuring natural language search, AI-driven neighborhood insights, and interactive property listings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
